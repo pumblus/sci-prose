@@ -1,5 +1,7 @@
 # sci-prose
 
+**English** | [简体中文](README.zh-CN.md)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-2f8f57?style=flat-square)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.9%2B%20stdlib%20only-1c1a15?style=flat-square)
 ![Scope](https://img.shields.io/badge/scope-CV%20%C2%B7%20ML%20%C2%B7%20Medical%20Imaging%20%C2%B7%20Nature-1c1a15?style=flat-square)
@@ -24,16 +26,17 @@ Typical LLM result paragraphs stuff parenthetical tuples into every sentence and
 
 ## Install
 
-Clone anywhere (e.g., `~/Projects/sci-prose`) and link into your workspace or global skills folder:
+Recommended (works with Claude Code, Codex, Antigravity, Cursor, OpenCode, and other Agent Skills clients):
+
+```bash
+npx skills add pumblus/sci-prose
+```
+
+Or clone manually without Node.js:
 
 ```bash
 git clone https://github.com/pumblus/sci-prose ~/Projects/sci-prose
-
-# Project-local (Antigravity / Claude Code / Codex / OpenCode)
 ln -s ~/Projects/sci-prose /path/to/paper-workspace/.agents/skills/sci-prose
-
-# Or global
-ln -s ~/Projects/sci-prose ~/.agents/skills/sci-prose
 ```
 
 ## Linter Quickstart
